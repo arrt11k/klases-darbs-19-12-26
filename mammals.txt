@@ -1,0 +1,7 @@
+hair;Does it have hair or fur?;yes
+milk;Does it feed its young with milk?;yes
+warm;Is it warm-blooded?;yes
+backbone;Does it have a backbone?;yes
+lungs;Does it breathe with lungs?;yes
+feathers;Does it have feathers?;no
+gills;Does it have gills?;no
